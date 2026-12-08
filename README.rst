@@ -16,8 +16,9 @@ FullPageOS is 100% free and open source and maintained by Guy Sheffer. If it's h
 
 |paypal|
 
-.. |paypal| image:: https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif
-   :target: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=26VJ9MSBH3V3W&source=url
+.. |paypal| image:: https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white
+   :target: https://www.paypal.com/donate/?hosted_button_id=26VJ9MSBH3V3W
+   :alt: Donate with PayPal
 
 Where to get it?
 ----------------
