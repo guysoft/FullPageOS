@@ -107,39 +107,9 @@ then
     setupcon -k --save-only
 fi
 
-# Add emoji support
+# Install color emoji without making it the default for generic text families.
+# Prioritizing the emoji font causes wide spaces and digits in Chromium's UI.
 apt-get install -y fonts-noto-color-emoji fontconfig
-mkdir -p /etc/fonts/conf.d
-cat > /etc/fonts/conf.d/99-fullpageos-emoji.conf <<'EOF'
-<?xml version="1.0"?>
-<!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
-<fontconfig>
-  <match target="pattern">
-    <test qual="any" name="family">
-      <string>sans-serif</string>
-    </test>
-    <edit name="family" mode="prepend" binding="strong">
-      <string>Noto Color Emoji</string>
-    </edit>
-  </match>
-  <match target="pattern">
-    <test qual="any" name="family">
-      <string>serif</string>
-    </test>
-    <edit name="family" mode="prepend" binding="strong">
-      <string>Noto Color Emoji</string>
-    </edit>
-  </match>
-  <match target="pattern">
-    <test qual="any" name="family">
-      <string>monospace</string>
-    </test>
-    <edit name="family" mode="prepend" binding="strong">
-      <string>Noto Color Emoji</string>
-    </edit>
-  </match>
-</fontconfig>
-EOF
 fc-cache -f
 
 #override password
